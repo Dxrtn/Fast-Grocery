@@ -177,6 +177,7 @@ header,
     flex: 0 0 calc(33.333% - 8px);
 }
 .item:hover{
+    background-color: #6f2f2b ;
     opacity: 0.8;
     transition: 0.2s;
     transform: translateY(-2px);
@@ -187,7 +188,8 @@ header,
     background-color: var(--color-secondary);
     border-radius: 12px;
     padding: 2px 6px 2px 6px;
-    color: white
+    color: white;
+    font-size: 12px;
 }
 
 
@@ -211,8 +213,20 @@ header,
 }
 
 .shopping-basket{
-    opacity: 0;
+    display: none;
 }
 
+.navbar{
+    flex-wrap: nowrap;
+}
+
+}
+
+@media (max-width: 380px){
+
+.navbar{
+    flex-direction: column;
+    justify-content: center;
+}
 
 }
