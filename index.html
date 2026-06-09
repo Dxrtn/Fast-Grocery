@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Grocery</title>
+    
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h1 class="main-title">
+                <a href="index.html">Fast Grocery</a>
+                <img class="shopping-basket" src="css/shopping-basket.png" alt="Icone de cesta de compras">
+            </h1>
+            <p class="side-title">Sua organização de forma simples e rápida!</p>
+        </nav>
+    </header>
+
+    <main class="main-container">
+
+        <section class="main-section">
+            <h2 class="title-list">Criação de lista</h2>
+            <div class="list-form">
+                <div class="list-input">
+                    <label class="label-text" for="item-name">Nome do item</label>
+                    <input id="item-name" class="input-item" type="text" placeholder="Ex: Leite integral">
+                </div>
+                <div class="list-input">
+                    <label class="label-text" for="item-category">Categoria do item</label>
+                    <input id="item-category" class="input-item" type="text" placeholder="Ex: Laticínios">
+                </div>
+                <button id="button-add" class="button-add" type="button">+ Adicionar item</button>
+            </div>
+        </section>
+
+        <section class="main-section">
+            <h2 class="title-list">Lista de compras</h2>
+            <div class="list-form">
+                <ul id="item-list" class="list-items">
+                    <li class="item">
+                        Arroz
+                        <p class="item-p">Grãos</p>
+                    </li>
+                    <li class="item">
+                        Feijão
+                        <p class="item-p">Grãos</p>
+                    </li>
+                    <li class="item">
+                        Macarrão
+                        <p class="item-p">Grãos</p>
+                    </li>
+                    <li class="item">
+                        Leite
+                        <p class="item-p">Laticínios</p>
+                    </li>
+                    <li class="item">
+                        Ovos
+                        <p class="item-p">Proteínas</p>
+                    </li>
+                    <li class="item">
+                        Café
+                        <p class="item-p">Grãos</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p class="footer-text">Fast Grocery © 2026 | Sua lista do seu jeito.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
